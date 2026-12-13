@@ -1,0 +1,9 @@
+= Virtual Networking
+
+[quote]
+link:https://www.virtualbox.org/manual/topics/networkingdetails.html#networkingdetails[Virtual Networking]
+
+Network Address Translation (NAT)::
+* 가상 머신에서 외부에 접근하는 가장 간단한 방법, 설정 불필요, 기본 모드
+* 외부에서 볼 수 없다, 포트포워딩 통해 가능
+* Oracle VirtualBox DHCP server에서 주소 할당 받는다.
